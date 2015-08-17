@@ -1,4 +1,3 @@
-- Write README file with deploy instructions
 - Write unit tests
 - Improve check-out/check-in detection
 - Test in SharePoint 2013 (vti_level property may return different values)
