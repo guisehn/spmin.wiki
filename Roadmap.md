@@ -1,4 +1,2 @@
 - Write unit tests
 - Improve check-out/check-in detection
-- Create control that renders CSS/Script tag based on environment (maybe)
-- Try to transform into a sandboxed solution (may be complicated because it includes external assemblies)
