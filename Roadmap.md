@@ -1,5 +1,4 @@
 - Write unit tests
 - Improve check-out/check-in detection
-- Test in SharePoint 2013 (vti_level property may return different values)
 - Create control that renders CSS/Script tag based on environment (maybe)
 - Try to transform into a sandboxed solution (may be complicated because it includes external assemblies)
