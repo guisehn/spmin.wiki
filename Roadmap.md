@@ -1,4 +1,3 @@
 - Write unit tests
 - Add a new release
-- Update the installation instructions (must specify web application URL)
 - Improve check-out/check-in detection
