@@ -1,5 +1,4 @@
 - Write unit tests
-- Transform the feature to site-scoped
 - Add a new release
 - Update the installation instructions (must specify web application URL)
 - Improve check-out/check-in detection
