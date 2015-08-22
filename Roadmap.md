@@ -1,3 +1,2 @@
 - Write unit tests
 - Add cache invalidation (hash or timestamp in the URL)
-- Improve check-out/check-in detection
