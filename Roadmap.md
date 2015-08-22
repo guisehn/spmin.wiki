@@ -1,4 +1,5 @@
 - Write unit tests
+- When in development environment mode, add query string parameter to emulate production environment (something like `?spmin=production`)
 - `IncludeOnce` attribute in registration controls: won't add the script/CSS again if it is already on page, with default value to `true` -- currently there is no checking around that
 - Make CssRegistration always render inside `<head>` tag
 - Add cache invalidation (hash or timestamp in the URL)
