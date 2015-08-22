@@ -1,2 +1,4 @@
 - Write unit tests
+- IncludeOnce attribute in registration controls
+- Make CssRegistration always render inside `<head>` tag
 - Add cache invalidation (hash or timestamp in the URL)
