@@ -5,6 +5,7 @@
 
 ## Priority: 2
 [ ] Make CssRegistration always render inside `<head>` tag
+
 [ ] Cache invalidation for minified files based on modification timestamp, adding it in query string (test performance before implementing) - it is not the best cache invalidation practice, but it would work well before implementing the hash-based file names.
 
 ## Priority: 3
@@ -12,4 +13,5 @@
 
 ## Priority: 4
 [ ] Move all minified assets to a new `SPMin` folder in Style Library's root folder. For `/Style Library/x/y/z.spm.css`, generate something like `/Style Library/SPMin/x-y-z.css`
+
 [ ] Add cache invalidation based on file content's hash. For `/Style Library/x/y/z.spm.css`, generate something like `/Style Library/SPMin/x-y-z-5f039b4ef0058a1d652f13d612375a5b.css` whereas `5f039b4ef0058a1d652f13d612375a5b` is the hash for the file's content
