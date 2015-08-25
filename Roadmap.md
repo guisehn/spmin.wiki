@@ -1,7 +1,7 @@
 ## Priority: 1
-[ ] Create a new release -- there are features released that are not in the latest release
+[ ] Create a new release -- there are features done that are not in the latest release
 
-[ ] *in development* -- `IncludeOnce` attribute in registration controls: won't add the script/CSS again if it is already on page, with default value to `true` -- currently there is no checking around that
+[x] `IncludeOnce` attribute in registration controls: won't add the script/CSS again if it is already on page, with default value to `true` -- currently there is no checking around that
 
 ## Priority: 2
 [ ] Make CssRegistration always render inside `<head>` tag, even if it's placed outside it
