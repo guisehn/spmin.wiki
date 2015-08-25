@@ -1,10 +1,12 @@
 ## Priority: 1
 [ ] Create a new release -- there are features done that are not in the latest release
 
+[ ] Update README.md regarding `AddToHead` attribute
+
 [x] `IncludeOnce` attribute in registration controls: won't add the script/CSS again if it is already on page, with default value to `true` -- currently there is no checking around that
 
 ## Priority: 2
-[ ] Make CssRegistration always render inside `<head>` tag, even if it's placed outside it
+[x] Make CssRegistration always render inside `<head>` tag, even if it's placed outside it
 
 [ ] Cache invalidation for minified files based on modification timestamp, adding it in query string (test performance before implementing) - it is not the best cache invalidation practice, but it would work well before implementing the hash-based file names.
 
