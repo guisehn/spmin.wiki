@@ -1,6 +1,4 @@
 ## Priority: 1
-[ ] Create a new release -- there are features done that are not in the latest release
-
 [ ] Update README.md regarding `AddToHead` attribute
 
 [x] `IncludeOnce` attribute in registration controls: won't add the script/CSS again if it is already on page, with default value to `true` -- currently there is no checking around that
