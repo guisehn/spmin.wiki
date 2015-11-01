@@ -1,2 +1,1 @@
-- Update README.md regarding `AddToHead` attribute
 - Write automated tests: test behavior for classes that are decoupled from SharePoint, and also write tests that connects to SharePoint using CSOM and tests the real event receiver working.
